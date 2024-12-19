@@ -8,9 +8,12 @@ The application contains of different roles and each role can or can't do someth
 ### Not logged in user (role do not exist) 
 - If a user is not logged in, then the user has limited access.
 - The user can see recipes, authors and filter.
+- Can read comments
 
 ### Visitor (Is set to default when a user is registrated)
-- A visitor can see recipes, authors, filter  and add to favorites
+- A visitor can see recipes, authors, filter
+- Add recipes / authors to favorites (not implemented)
+- Create comments on recipes
 
 ### Author (Currently needs to be set in database)
 - An author can do everything a visitor can do and more
