@@ -32,3 +32,6 @@ Mainly just threw the code in there to later on refactor bit by bit for learning
 - Open the project
 - Navigate to client
 - Run `npx vitest run` to run all the tests
+
+### Next step
+- Go to wiki page "How to" for the next step on how to navigate the application
