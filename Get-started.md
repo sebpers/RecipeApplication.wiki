@@ -15,6 +15,7 @@ Mainly just threw the code in there to later on refactor bit by bit for learning
 - Download .Net 8
 - Open up the project, navigate to the second API folder
 - Run `dotnet build` to build the project
+- Make sure the server is running for the next step
 - Run `dotnet ef build migrations` to run the migrations add the tables to the database
 - run `dotnet run` or click on the green arrow in the header to run the server
   
@@ -22,7 +23,7 @@ Mainly just threw the code in there to later on refactor bit by bit for learning
 - Currently no tests implemented
 
 ### Frontend (React)
-- Open upp the project
+- Open up the project
 - Navigate to client
 - Run `npm i` in the terminal to install all the packages
 - Run `npm run dev` to run the client server
