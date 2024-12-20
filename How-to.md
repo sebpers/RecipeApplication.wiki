@@ -10,16 +10,16 @@ The application contains of different roles and each role can or can't do someth
 - The user can see recipes, authors and filter.
 - Can read comments
 
-### Visitor (Is set to default when a user is registrated)
+### Visitor
 - A visitor can see recipes, authors, filter
 - Add recipes / authors to favorites (not implemented)
 - Create comments on recipes
 
-### Author (Currently needs to be set in database)
+### Author
 - An author can do everything a visitor can do and more
 - An author can add, delete and edit (edit not currently implemented) it's own recipes
 
-### Admin (Currently needs to be set in database)
+### Admin
 - Can do everything
 - Add, delete and edit authors/recipes (Edit for recipe and author not yet implemented, delete author is not implemented either)
 - Can add user roles to users (Not implemented)
