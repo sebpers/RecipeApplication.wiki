@@ -17,7 +17,7 @@ Mainly just threw the code in there to later on refactor bit by bit for learning
 - Run `dotnet build` to build the project
 - Make sure the server is running for the next step
 - Check if `entity framework` is installed by using `dotnet ef`
-- If itäs not insttalled, install it by typing `dotnet tool install dotnet-ef` in terminal
+- If it's not insttalled, install it by typing `dotnet tool install dotnet-ef` in terminal
 - Run `dotnet ef build migrations` to run the migrations add the tables to the database
 - run `dotnet run` or click on the green arrow in the header to run the server
   
