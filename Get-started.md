@@ -15,6 +15,7 @@ Mainly just threw the code in there to later on refactor bit by bit for learning
 - Download .Net 8
 - Open up the project, navigate to the second API folder
 - Make sure to change the database name in `appsettings.json`
+- Change the :port to `5098` in `validAudience` within `appsettings.json`
 - Run `dotnet build` to build the project
 - Make sure the server is running for the next step
 - Check if `entity framework` is installed by using `dotnet ef`
